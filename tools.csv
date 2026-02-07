@@ -1,0 +1,83 @@
+Name,Category,Description,Link
+minimap2,Alignment,Fast and versatile pairwise aligner for long reads,https://github.com/lh3/minimap2
+HISAT2,Alignment,Fast and sensitive spliced alignment to reference genomes,http://daehwankimlab.github.io/hisat2/
+STAR,Alignment,Spliced transcripts alignment to a reference,https://github.com/alexdobin/STAR
+bowtie2,Alignment,Fast and accurate short read alignment,http://bowtie-bio.sourceforge.net/bowtie2/
+Bakta,Annotation,Rapid and standardized bacterial genome annotation,https://github.com/oschwengers/bakta
+CheckM2,Annotation,Assessing genome bin quality using machine learning,https://github.com/chklovski/CheckM2
+Prokka,Annotation,Rapid prokaryotic genome annotation,https://github.com/tseemann/prokka
+QUAST,Annotation,Quality assessment tool for genome assemblies,http://quast.sourceforge.net/
+MultiQC,Annotation,Aggregate bioinformatics results across samples,https://multiqc.info/
+Canu,Assembly,Long-read genome assembler for PacBio and Nanopore,https://github.com/marbl/canu
+Flye,Assembly,De novo assembler for long reads using repeat graphs,https://github.com/fenderglass/Flye
+hifiasm,Assembly,Haplotype-resolved assembler for accurate long reads,https://github.com/chhylp123/hifiasm
+MEGAHIT,Assembly,Ultra-fast metagenome assembler,https://github.com/voutcn/megahit
+NextDenovo,Assembly,Fast and accurate long-read genome assembler,https://github.com/Nextomics/NextDenovo
+Raven,Assembly,De novo genome assembler for long uncorrected reads,https://github.com/lbcb-sci/raven
+SPAdes,Assembly,Genome assembler for small genomes and metagenomes,https://github.com/ablab/spades
+Trinity,Assembly,De novo reconstruction of transcriptomes from RNA-seq,https://github.com/trinityrnaseq/trinityrnaseq
+Unicycler,Assembly,Hybrid assembly pipeline for bacterial genomes,https://github.com/rrwick/Unicycler
+Verkko,Assembly,Telomere-to-telomere assembly of diploid genomes,https://github.com/marbl/verkko
+wtdbg2,Assembly,Fast and accurate long-read assembler,https://github.com/ruanjue/wtdbg2
+compare_knockout_cas_systems,CRISPR,Compare different CRISPR/Cas systems for knockout efficiency and specificity,
+compare_delivery_methods,CRISPR,Compare different CRISPR delivery methods including viral and non-viral approaches,
+search_plasmids,Database Integrations,"Search Addgene catalog for plasmids by name, gene, species, depositor, or other criteria",https://www.addgene.org/
+get_plasmid,Database Integrations,Get detailed information about a specific Addgene plasmid by ID,https://www.addgene.org/
+get_plasmid_with_sequences,Database Integrations,Get plasmid information including full nucleotide sequences and annotations,https://www.addgene.org/
+get_addgene_sequence_files,Database Integrations,Get URLs for downloadable GenBank (.gbk) and SnapGene (.dna) sequence files,https://www.addgene.org/
+predict_admet_properties,Drug Discovery,"Predict ADMET properties (absorption, distribution, metabolism, excretion, toxicity) for compounds using DeepPurpose ML models",
+perform_gateway_lr_reaction,Gateway Cloning,Perform Gateway cloning by extracting insert and inserting into destination,
+get_gateway_lr_protocol,Gateway Cloning,Generate protocol for Gateway LR cloning,
+design_complete_gibson_assembly,Gibson Assembly,"Complete Gibson Assembly workflow: linearize backbone, design primers, and assemble",
+design_golden_gate_insert_oligos,Golden Gate Assembly,Design oligos for Golden Gate assembly by identifying backbone overhangs,
+get_golden_gate_protocol,Golden Gate Assembly,Return customized protocol for Golden Gate assembly,
+perform_golden_gate_assembly,Golden Gate Assembly,Perform Golden Gate assembly to predict final construct sequences,
+get_oligo_annealing_protocol,Golden Gate Assembly,Return standard protocol for annealing oligonucleotides,
+assemble_overlapping_oligos,Lab Protocols,Assemble two DNA sequences into an oligo with overhangs,
+get_transformation_protocol,Lab Protocols,Return standard protocol for bacterial transformation,
+get_transfection_protocol,Lab Protocols,Return standard protocol for chemical transfection,
+get_lentivirus_production_protocol,Lab Protocols,Return standard protocol for lentivirus production using HEK293T cells,
+get_facs_sorting_protocol,Lab Protocols,Return standard protocol for fluorescence-activated cell sorting,
+get_gene_editing_amplicon_pcr_protocol,Lab Protocols,Return protocol for gene editing amplicon PCR for downstream analysis,
+get_western_blot_protocol,Lab Protocols,Return standard protocol for Western blot protein detection,
+run_pcr_reaction,PCR & Cloning,Run PCR amplification with given primers and sequence,
+run_multi_primer_pcr,PCR & Cloning,Run PCR amplification with multiple primers considering all combinations,
+find_specific_restriction_sites,PCR & Cloning,Identify restriction enzyme sites in a DNA sequence,
+find_all_common_restriction_sites,PCR & Cloning,Find restriction enzyme sites from a curated list of common enzymes,
+digest_with_restriction_enzymes,PCR & Cloning,Digest DNA using restriction enzymes and return resulting fragments,
+align_primers_to_sequence,Primer Design,Align short sequences (primers) to a longer sequence,
+design_simple_primer,Primer Design,Design a single primer within a given sequence window,
+design_pcr_primers_with_overhangs,Primer Design,Design two primers to amplify a target sequence with optional overhangs,
+design_sanger_verification_primers,Primer Design,Design Sanger sequencing primers to verify a specific region in a plasmid,
+DIAMOND,Search,Ultra-fast sequence aligner for protein and translated DNA,https://github.com/bbuchfink/diamond
+MMseqs2,Search,Fast and sensitive sequence search and clustering,https://github.com/soedinglab/MMseqs2
+find_open_reading_frames,Sequence Analysis,Find all Open Reading Frames (ORFs) in a DNA sequence,
+compare_sequences_for_mutations,Sequence Analysis,Compare query sequence against reference to identify mutations,
+fetch_gene_coding_sequence,Sequence Analysis,Retrieve coding sequences for a gene from NCBI Entrez databases,
+Dorado,Sequencing,High-accuracy basecaller for Oxford Nanopore,https://github.com/nanoporetech/dorado
+Medaka,Sequencing,Sequence correction and variant calling for Nanopore,https://github.com/nanoporetech/medaka
+CellBender,Single Cell,Removing ambient RNA from single-cell data,https://github.com/broadinstitute/CellBender
+Cellpose,Single Cell,Deep learning cell segmentation,https://www.cellpose.org/
+AlphaFold,Structure Prediction,AI-based protein structure prediction with atomic accuracy,https://github.com/google-deepmind/alphafold
+Boltz-2,Structure Prediction,Next-generation protein structure prediction model,https://github.com/jwohlwend/boltz
+BoltzGen,Structure Prediction,Generative model for protein structure design,
+Chai-1,Structure Prediction,Multi-modal foundation model for molecular structure prediction,https://www.chaidiscovery.com/
+ImmuneBuilder,Structure Prediction,Deep learning tool for antibody and TCR structure prediction,https://github.com/oxpig/ImmuneBuilder
+RFAntibody,Structure Prediction,RoseTTAFold-based antibody structure prediction,
+RFDiffusion,Structure Prediction,Diffusion model for de novo protein design,https://github.com/RosettaCommons/RFdiffusion
+Rosetta,Structure Prediction,"Suite for protein structure prediction, design, and docking",https://www.rosettacommons.org/
+ProteinMPNN,Structure Prediction,Deep learning for protein sequence design,https://github.com/dauparas/ProteinMPNN
+ThermoMPNN,Structure Prediction,Protein stability prediction and design,
+Foldseek,Structure Prediction,Fast and accurate protein structure search,https://github.com/steineggerlab/foldseek
+Kallisto,Transcriptomics,Near-optimal probabilistic RNA-seq quantification,https://pachterlab.github.io/kallisto/
+Salmon,Transcriptomics,Fast and bias-aware transcript quantification,https://combine-lab.github.io/salmon/
+StringTie,Transcriptomics,Transcript assembly and quantification,https://ccb.jhu.edu/software/stringtie/
+STAR-Fusion,Transcriptomics,Detection of fusion transcripts from RNA-seq,https://github.com/STAR-Fusion/STAR-Fusion
+BCFtools,Variant Calling,Utilities for variant calling and manipulating VCF files,http://samtools.github.io/bcftools/
+Clair3,Variant Calling,Deep learning-based variant caller for long reads,https://github.com/HKU-BAL/Clair3
+FreeBayes,Variant Calling,Bayesian haplotype-based genetic polymorphism discovery,https://github.com/freebayes/freebayes
+Longshot,Variant Calling,Diploid variant calling from long reads,https://github.com/pjedge/longshot
+NanoCaller,Variant Calling,Deep learning variant caller for Nanopore data,https://github.com/WGLab/NanoCaller
+PEPPER-DeepVariant,Variant Calling,Accurate variant calling for long reads,https://github.com/kishwarshafin/pepper
+Sniffles,Variant Calling,Structural variant caller for long reads,https://github.com/fritzsedlazeck/Sniffles
+Strelka2,Variant Calling,Fast and accurate variant caller,https://github.com/Illumina/strelka

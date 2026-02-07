@@ -1,0 +1,69 @@
+Name,Category,Description,Link
+COSMIC,Cancer,Catalogue of Somatic Mutations in Cancer,https://cancer.sanger.ac.uk/cosmic
+TCGA,Cancer,The Cancer Genome Atlas - comprehensive cancer genomics data,https://www.cancer.gov/tcga
+cBioPortal,Cancer,Cancer genomics portal for exploration and analysis,https://www.cbioportal.org/
+DepMap,Cancer,Cancer dependency map - genetic dependencies in cancer cell lines,https://depmap.org/portal/
+DisGeNET,Disease,Database of gene-disease associations,https://www.disgenet.org/
+OMIM,Disease,Online Mendelian Inheritance in Man - human genes and genetic disorders,https://omim.org/
+GWAS Catalog,Disease,Curated collection of published genome-wide association studies,https://www.ebi.ac.uk/gwas/
+OpenTargets,Disease,Platform for systematic drug target identification and prioritization,https://www.opentargets.org/
+Monarch,Disease,"Integrated knowledge graph of genes, diseases, and phenotypes",https://monarchinitiative.org/
+HPO,Disease,Human Phenotype Ontology - standardized vocabulary for phenotypic abnormalities,https://hpo.jax.org/
+ClinPGx,Disease,Clinical pharmacogenomics database for drug-gene interactions,https://www.clinpgx.org/
+ChEMBL,Drugs,Database of bioactive molecules with drug-like properties,https://www.ebi.ac.uk/chembl/
+PubChem,Drugs,Database of chemical molecules and their biological activities,https://pubchem.ncbi.nlm.nih.gov/
+BindingDB,Drugs,Database of measured binding affinities for drug-target interactions,https://www.bindingdb.org/
+DDInter,Drugs,Drug-Drug Interaction database,http://ddinter.scbdd.com/
+Broad Repurposing Hub,Drugs,Library of FDA-approved drugs for drug repurposing,https://www.broadinstitute.org/drug-repurposing-hub
+OpenFDA,Drugs,FDA drug and device data including adverse events and labeling,https://open.fda.gov/
+ClinicalTrials.gov,Drugs,Database of clinical studies conducted around the world,https://clinicaltrials.gov/
+DailyMed,Drugs,Drug labeling information from FDA,https://dailymed.nlm.nih.gov/
+Ensembl,Genomics,Genome browser for vertebrate genomes with annotation and comparative genomics,https://ensembl.org/
+NCBI Gene,Genomics,"Gene-centered information including sequences, maps, pathways, and phenotypes",https://www.ncbi.nlm.nih.gov/gene/
+NCBI Protein,Genomics,"Protein sequence database from GenBank, RefSeq, and other sources",https://www.ncbi.nlm.nih.gov/protein/
+NCBI Taxonomy,Genomics,Taxonomic classification and nomenclature for all organisms,https://www.ncbi.nlm.nih.gov/taxonomy/
+GEO,Genomics,Gene Expression Omnibus - functional genomics data repository,https://www.ncbi.nlm.nih.gov/geo/
+dbSNP,Genomics,Database of single nucleotide polymorphisms and other variations,https://www.ncbi.nlm.nih.gov/snp/
+ClinVar,Genomics,Archive of relationships between human variations and phenotypes,https://www.ncbi.nlm.nih.gov/clinvar/
+SRA,Genomics,Sequence Read Archive - raw sequencing data repository,https://www.ncbi.nlm.nih.gov/sra/
+GeneCards,Genomics,Searchable integrative database providing comprehensive gene-centric information,https://www.genecards.org/
+gnomAD,Genomics,Genome Aggregation Database - aggregated exome and genome sequencing data,https://gnomad.broadinstitute.org/
+UCSC Genome Browser,Genomics,UCSC Genome Browser with reference genome assemblies and annotations,https://genome.ucsc.edu/
+GTEx,Genomics,Genotype-Tissue Expression - gene expression across human tissues,https://gtexportal.org/
+GeneBass,Genomics,Exome-based association statistics from UK Biobank,https://genebass.org/
+McPAS-TCR,Immunology,Database of pathology-associated T cell receptor sequences,http://friedmanlab.weizmann.ac.il/McPAS-TCR/
+STRING,Interactions,Protein-protein interaction networks and functional enrichment,https://string-db.org/
+BioGRID,Interactions,Biological General Repository for Interaction Datasets,https://thebiogrid.org/
+Human Protein Atlas,Interactions,Tissue and cell distribution of human proteins,https://www.proteinatlas.org/
+PrimeKG,Interactions,Precision medicine knowledge graph for drug repurposing,https://github.com/mims-harvard/PrimeKG
+PubMed,Literature,Biomedical literature database with over 35 million citations,https://pubmed.ncbi.nlm.nih.gov/
+TxGNN,ML Predictions,Therapeutic target prediction using graph neural networks,https://github.com/mims-harvard/TxGNN
+evebio.org,ML Predictions,Evolutionary model of variant effects for protein fitness prediction,https://data.evebio.org/
+P-HIPSTer,ML Predictions,Predicted host-pathogen protein-protein interactions,http://phipster.org/
+MouseMine,Model Organisms,Integrated mouse genomics data from MGI,http://www.mousemine.org/
+Addgene,Molecular Biology,Global nonprofit plasmid repository for CRISPR and other reagents,https://www.addgene.org/
+CRISPick,Molecular Biology,CRISPR sgRNA design tool from Broad Institute,https://portals.broadinstitute.org/gppx/crispick/public
+LINCS L1000,Molecular Biology,Library of Integrated Network-Based Cellular Signatures - gene expression perturbation profiles,https://maayanlab.cloud/sigcom-lincs/
+KEGG,Pathways,Kyoto Encyclopedia of Genes and Genomes - pathway and molecular network database,https://www.genome.jp/kegg/
+Reactome,Pathways,Curated knowledgebase of biological pathways and reactions,https://reactome.org/
+Gene Ontology,Pathways,Structured vocabulary for gene product characteristics across species,http://geneontology.org/
+MSigDB,Pathways,Molecular Signatures Database - gene set collections for GSEA,https://www.gsea-msigdb.org/gsea/msigdb/
+PRIDE,Proteomics,PRoteomics IDEntifications database - proteomics data repository,https://www.ebi.ac.uk/pride/
+miRTarBase,RNA,Database of experimentally validated microRNA-target interactions,https://mirtarbase.cuhk.edu.cn/
+miRDB,RNA,MicroRNA target prediction and functional annotation database,https://mirdb.org/
+ENCODE SCREEN,Regulatory,Registry of candidate cis-regulatory elements from ENCODE,https://screen.encodeproject.org/
+JASPAR,Regulatory,Database of transcription factor binding profiles,https://jaspar.genereg.net/
+ReMap,Regulatory,Database of regulatory regions from ChIP-seq experiments,https://remap.univ-amu.fr/
+ENCODE,Regulatory,Encyclopedia of DNA Elements - functional genomics data,https://www.encodeproject.org/
+CZI Cell Census,Single Cell,Chan Zuckerberg Initiative Cell Census - reference single-cell datasets,https://cellxgene.cziscience.com/
+Human Cell Atlas,Single Cell,Comprehensive reference maps of human cells,https://www.humancellatlas.org/
+CellMarker 2.0,Single Cell,Database of cell markers for cell type identification,http://www.bio-bigdata.center/CellMarker/
+PDB,Structures,Protein Data Bank - archive of 3D structural data for biological molecules,https://www.rcsb.org/
+AlphaFold DB,Structures,Database of protein structure predictions from AlphaFold,https://alphafold.ebi.ac.uk/
+UniProt,Structures,Universal Protein Resource - comprehensive protein sequence and functional information,https://www.uniprot.org/
+InterPro,Structures,"Database of protein families, domains, and functional sites",https://www.ebi.ac.uk/interpro/
+RummaGEO,Other,Search engine for GEO gene expression signatures,https://rummageo.com/
+Ginkgo GDP,Other,Ginkgo bioworks genetic design platform data,https://www.ginkgobioworks.com/
+QuickGO,Other,Gene Ontology browser from EMBL-EBI,https://www.ebi.ac.uk/QuickGO/
+UniChem,Other,Cross-reference for chemical structures across databases,https://www.ebi.ac.uk/unichem/
+EMDB,Other,Electron Microscopy Data Bank - 3D EM density maps,https://www.ebi.ac.uk/emdb/
